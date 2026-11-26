@@ -1,5 +1,8 @@
 # EMBERSHIFT
 
+Live demo: **https://kekcek1.github.io/embershift/**  
+Repository: **https://github.com/Kekcek1/embershift**
+
 An original browser survival-roguelite vertical slice. Keep a city under the roots alive by running three underground sectors, routing a shared heat circuit, saving residents, recovering blueprints, and repairing relays.
 
 No build step. No external assets. The game runs from `file://` or any static server.
