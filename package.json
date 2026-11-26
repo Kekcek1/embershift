@@ -1,0 +1,13 @@
+{
+  "name": "embershift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EMBERSHIFT - deterministic top-down survival roguelite vertical slice",
+  "scripts": {
+    "serve": "node scripts/serve.cjs",
+    "test": "node tests/core.test.cjs",
+    "test:input": "node scripts/input-test.mjs .",
+    "test:play": "node scripts/playthrough-test.mjs .",
+    "shots": "node scripts/shots.mjs . _wip/shots"
+  }
+}

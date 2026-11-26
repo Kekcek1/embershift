@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14100f">
+  <meta name="description" content="EMBERSHIFT - a deterministic top-down survival roguelite vertical slice. Route heat, rescue residents, and keep the underground city alive.">
+  <title>EMBERSHIFT</title>
+  <style>
+    :root { color-scheme: dark; }
+    html, body { margin: 0; min-height: 100%; background: #14100f; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e9d7b0;
+      font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+      overflow-x: hidden;
+    }
+    .shell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 8px;
+      max-width: 100vw;
+      box-sizing: border-box;
+    }
+    .brand {
+      font-size: 10px;
+      letter-spacing: 0.38em;
+      color: #6b4630;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .brand strong { color: #f2a23c; font-weight: 600; }
+    canvas {
+      display: block;
+      background: #14100f;
+      box-shadow: inset 0 0 0 2px #3d2a20, 0 0 0 1px #14100f, 0 14px 48px rgba(0, 0, 0, 0.65);
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      touch-action: none;
+      outline: none;
+      max-width: 100vw;
+    }
+    canvas:focus-visible { box-shadow: inset 0 0 0 2px #f2a23c, 0 0 0 1px #14100f, 0 14px 48px rgba(0, 0, 0, 0.65); }
+    .hint {
+      font-size: 9px;
+      line-height: 1.5;
+      letter-spacing: 0.14em;
+      color: #6b4630;
+      text-align: center;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .hint b { color: #a9774d; font-weight: 400; }
+    .sr {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    @media (max-height: 560px) {
+      .brand, .hint { display: none; }
+      .shell { gap: 4px; padding: 4px; }
+    }
+    @media (max-width: 520px) {
+      body { background: radial-gradient(circle at 50% 38%, #2a1e18 0, #14100f 62%); }
+      .shell { gap: 18px; }
+      .brand { font-size: 11px; letter-spacing: 0.32em; }
+      .hint { font-size: 10px; line-height: 1.7; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="brand"><strong>EMBERSHIFT</strong> / LOCAL SLICE 0.1</div>
+    <canvas id="game" width="384" height="216" tabindex="0"
+      aria-label="EMBERSHIFT: top-down survival game. Use WASD to move, E to act, Q to switch the heat relay, P to pause."></canvas>
+    <div class="hint"><b>WASD</b> move &nbsp; <b>E</b> act &nbsp; <b>Q</b> relay &nbsp; <b>P</b> pause<br>local prototype / no sdk / no network</div>
+    <div id="sr-status" class="sr" role="status" aria-live="polite"></div>
+    <noscript>EMBERSHIFT requires JavaScript.</noscript>
+  </div>
+  <script src="src/font.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/core.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>
